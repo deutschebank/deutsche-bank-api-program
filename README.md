@@ -1,5 +1,9 @@
 # Deutsche Bank API Program
 
+This repository has been retired and is no longer actively maintained.
+The content remains available for reference purposes, but no further development, updates, or contributions are planned.
+For current Deutsche Bank API documentation, code samples, and information about available APIs, please refer to the Deutsche Bank Developer Portal: [*https://developer.db.com/*].
+
 Open banking nowadays is not just a fashionable term, but has found its way into the everyday life of many financial service providers. 
 With the API Program, Deutsche Bank makes a large amount of customer data accessible to third parties via public APIs. 
 The technical cornerstone of this is the Developer Portal. With this repo, we would like to make it a little easier for interested developers 
